@@ -1,0 +1,192 @@
+**In this section of the lab, we'll be starting with configuring Build and Deploy Details.**
+
+* Build Details of Backend-DB service
+* Deploy details of Backend-DB service
+* Deploy Backend-DB service on K8s Cluster
+* Validate deployment of Backend-DB service
+
+## Before You Begin
+
+### Prerequisites
+
+* Backend-DB Service
+
+## Step 1
+
+### Build Image Configuration for Backend-DB Service:
+
+*  **It's time when we can start working with `Configure Build` part.**
+
+* **Scroll down and Click on `Configure Build` button that is placed on center.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/5-svc.png)
+
+* **Fill the required details for `Source Details` section and click on Continue.**
+
+  * **GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git**
+  * **Branch: Main**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/6-svc.png)
+
+* **Build Context: .**
+* **Please Enter Docker File Path with respect to build context: DockerFile.mysql**
+* **Image Name: Leave that as default value # This name will come automatically .**
+
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/7-svc.png)
+
+* **Fill the required details for CI Details section and click on Continue.**
+
+  * **Language: Other       #As this service is for MySQL DB**
+  * **CI Scope: NO**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/8-svc.png)
+
+* **Fill the required details for Env Variable section and click on Continue.**
+
+  * **We are leaving it default for now by setting it to no and click on `Continue` button.**
+
+* **Fill the required details for Hooks section and click on Submit.**
+
+  * **We are leaving it default for now by setting it to no**
+
+* **Now your job is ready for building the Image.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/9-svc.png)
+
+* **Now Click on `Build` icon.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/10-svc.png)
+
+
+* **Now click on `Trigger Build` button to build job for Backend-DB Service.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/f8dbd389-9772-48de-8a1c-777a767d1942)
+
+* **Scroll down and Click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/30ff33a6-ffec-4c86-a1fd-b4e16981e950)
+
+* **As we saw that our Build Job completed successfully, Now we can move to create the Job for Deploy docker image.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/28ec31f8-c7c1-44fb-9ac6-7905de2c87d9)
+
+
+## Step 2
+
+### Deploy Details Configuration for Backend-DB Service:
+
+* **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retuen to your previous tab for BuildPiper-UI section.**
+  * **Scroll down and click on `DEPLOY DETAILS`**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/0194d76c-d48b-4d94-9158-372b814f8b7f)
+
+* Now click on `BuildPiper-UI` continue button.
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/820bead2-774b-4a3a-80ca-6acc77460287)
+
+* **Fill the Required Details for Access Level Section and click on Continue.**
+
+* Service Name: your-team-namebackend-db-dev-dev              # This name will come automatically
+* Image Name: your-team-name-backend-backend-db/dev/dev       # This name will come automatically
+* Deployment Name: your-team-name-backend-db-dev-dev          # This name will come automatically
+* Desired Replica Count: 1                                    # This name will come automatically
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/11-svc.png)
+
+* **Scroll down in this page and click on `Add Access level`.**
+* Ingress Type: Choosing it as Private as it is Database
+* Port: 3306
+* Name: sql-port
+* **Then click on Update button**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/12-svc.png)
+
+* **Then click on Continue button.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/6da84e58-a9c4-43c1-a1cc-36b24efcbe8c)
+
+* **Fill the Required Details for Request Quota Section and click on Continue.**
+
+* We will be updating values for Memory and CPU Quota.
+* Request Memory Quota: 500
+* Request CPU Quota: 500
+
+* **Leave other values as default. For more information** [Click here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/setresource)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/ff1f9545-8c91-4030-934a-2b37d7fcb8ff)
+
+* **Fill the Required Details for Configuration & Secrets Section and click on Continue.**
+
+  * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/secrets&config)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/77e6128f-240d-4260-9ecb-6beec6c54c7f)
+
+* **Fill the Required Details for Env variables Section and click on Continue.**
+
+  * **Leave all values as default. For more information** [Click Here](http://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/environmentvar)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/3be9118d-b4ae-48d8-85ac-28f7d4f91930)
+
+* **Fill the Required Details for Node And Service Affinity Section and click on Continue.**
+
+  * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/affinity)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/68516e59-fa1d-4aab-b0c1-d85b6027e4ee)
+
+* **Fill the Required Details for Tolerations And Priorities Section and click on Continue.**
+
+   * **Leave all values as default**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/c2cf153b-e657-4523-8d07-d39bdc3d1ee7)
+
+* **Fill the Required Details for Liveness/Readiness Section and click on Continue.**
+
+  * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/setliveness)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/1b9a9e93-a05c-43ac-9d7c-a6488bce0877)
+
+* **Fill the Required Details for Lables/Annotations Section and click on Continue.**
+
+  * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/labels)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/c8721c1e-b7a8-401f-9144-eee56f619e16)
+
+* **Fill the Required Details for Hooks Section and click on Submit.**
+
+  * **Leave all values as default. For more information** [Click Here](buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/preposthooks)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/05c008b8-acbb-419b-b71a-5c4b7a3097a9)
+
+* Now our Service Configs are completed to deploy Backend-DB Service
+
+* **Let's deploy the image now to our cluster**
+  * **Click on deploy icon.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/13-svc.png)
+
+* **Now select tag and Click on Trigger Deploy button.**
+  * **tag: latest**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/14-svc.png)
+
+* **For checking your deployment logs, scroll down and click on Deploy#{Build Number}. A new tab will open.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/35027ba2-0517-4476-8c04-fb9275cf9c52)
+
+* **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/15-svc.png)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/16-svc.png)
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/17-svc.png)
+
+
+* **Return to your old tab and see we have successfully deployed our Backend-DB Service.**
+
+![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/b124de5e-3e7a-41d6-b847-fc4ae3be4261)
+
+***
+
+`Fantastic Team, We hope everyone has successfully completed the deployment of Backend-DB Service, now lets move to the next part of onboarding our Frontend Service.`
