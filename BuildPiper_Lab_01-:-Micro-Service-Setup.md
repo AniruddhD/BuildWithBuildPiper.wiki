@@ -19,25 +19,25 @@ So in layman terms we will be having 2 MicroService. And for each MS we have to 
 
 ### Step 1
 
-* **As a first step In our Application Section , We need to go to the Services Section and click on `Create Service` button.**
+* **As a first step In our Application Section , We need to go to the Services Section and click on `Add Service` button.**
 
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/1-svc.png)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/0fef05d6-5868-474a-9155-51ed7c806a69" />
 
 
 *  **Choose the Service Name that you want to have and click on Save & Continue.**
 
 
-   * **Name of Your Service should be `<your-team-name>-backend-db`**. eg: team1-backend-db
+   * **Name of Your Service should be `<your-team-name>-backend-db`**. eg: team01-backend-db
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/2-svc.png)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/891e3b7b-f9d9-4a66-bb76-f60554ebaf0d" />
 
-*  **Now Select `Environment` and `User Group Access` that you want to give to the service and click on Save & Continue.**
+*  **Now Select `Environment` that you want to give to the service and click on Save & Continue.**
 
    * **Environment: dev**
-   * **User Role Group: DEVOPS**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/3-sc.png)
+<img width="1920" height="912" alt="image" src="https://github.com/user-attachments/assets/9369895a-ff25-4b4a-a64f-3204f77e255f" />
+
 
 * **Now you are at Service Home Page where you can choose all the steps you want to perform on this service.**
 
