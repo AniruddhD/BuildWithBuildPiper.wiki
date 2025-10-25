@@ -36,7 +36,7 @@ So in layman terms we will be having 2 MicroService. And for each MS we have to 
 
    * **Environment: dev**
 
-<img width="1920" height="912" alt="image" src="https://github.com/user-attachments/assets/9369895a-ff25-4b4a-a64f-3204f77e255f" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/9369895a-ff25-4b4a-a64f-3204f77e255f" />
 
 
 * **Now you are at Service Home Page where you can choose all the steps you want to perform on this service.**
