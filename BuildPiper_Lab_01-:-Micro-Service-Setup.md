@@ -36,11 +36,12 @@ So in layman terms we will be having 2 MicroService. And for each MS we have to 
 
    * **Environment: dev**
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/9369895a-ff25-4b4a-a64f-3204f77e255f" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/9b4213de-076f-4317-837a-1264654a17a4" />
 
 
 * **Now you are at Service Home Page where you can choose all the steps you want to perform on this service.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/4-svc.png)
+<img width="1920" height="912" alt="image" src="https://github.com/user-attachments/assets/da10ee46-f385-4efb-be58-535333e24dd8" />
+
 
 **`Pretty Good Everyone, We have onboarded a Service under the application, now it's time to build and deploy it. Let's move to next part where we gonna configure both build and deploy details of the MicroService.`**
