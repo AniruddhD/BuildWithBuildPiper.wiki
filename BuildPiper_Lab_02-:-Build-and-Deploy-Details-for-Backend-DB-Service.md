@@ -19,49 +19,48 @@
 
 * **Scroll down and Click on `Configure Build` button that is placed on center.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/5-svc.png)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/3997304d-dd68-4172-a4da-85d15838d64c" />
+
 
 * **Fill the required details for `Source Details` section and click on Continue.**
 
   * **GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git**
   * **Branch: Main**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/6-svc.png)
-
 * **Build Context: .**
 * **Please Enter Docker File Path with respect to build context: DockerFile.mysql**
 * **Image Name: Leave that as default value # This name will come automatically .**
 
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/f82dd54e-2a6e-4ad0-9b0d-10f1908643a0" />
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/7-svc.png)
-
-* **Fill the required details for CI Details section and click on Continue.**
-
-  * **Language: Other       #As this service is for MySQL DB**
-  * **CI Scope: NO**
-
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/8-svc.png)
 
 * **Fill the required details for Env Variable section and click on Continue.**
 
   * **We are leaving it default for now by setting it to no and click on `Continue` button.**
 
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/aa1e50ea-d9bd-4de3-8ee5-e18d08996e8a" />
+
+
 * **Fill the required details for Hooks section and click on Submit.**
 
   * **We are leaving it default for now by setting it to no**
 
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/f557a11b-f5e6-47d8-a86b-061deac4dd8a" />
+
+
 * **Now your job is ready for building the Image.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/9-svc.png)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/0f55db57-2d0f-4fff-b21b-72bd154b3a23" />
+
 
 * **Now Click on `Build` icon.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/10-svc.png)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/6cdd92d6-b7f4-4da7-b916-9e078b01f299" />
 
 
 * **Now click on `Trigger Build` button to build job for Backend-DB Service.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/f8dbd389-9772-48de-8a1c-777a767d1942)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/2abe4529-57f1-4c6f-83e9-c5ffe641d335" />
+
 
 * **Scroll down and Click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
 
