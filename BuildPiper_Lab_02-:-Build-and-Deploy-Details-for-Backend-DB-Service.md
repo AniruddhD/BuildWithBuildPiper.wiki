@@ -78,11 +78,13 @@
 * **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retuen to your previous tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/0194d76c-d48b-4d94-9158-372b814f8b7f)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/676967bb-43d1-4817-b22b-54f8819c0f17" />
+
 
 * Now click on `BuildPiper-UI` continue button.
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/820bead2-774b-4a3a-80ca-6acc77460287)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/a2260c4e-070f-4393-8b84-7fb3af29f960" />
+
 
 * **Fill the Required Details for Access Level Section and click on Continue.**
 
@@ -91,19 +93,19 @@
 * Deployment Name: your-team-name-backend-db-dev-dev          # This name will come automatically
 * Desired Replica Count: 1                                    # This name will come automatically
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/11-svc.png)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/f78d5c99-b544-4c95-89b4-8ba407bc74fb" />
 
 * **Scroll down in this page and click on `Add Access level`.**
 * Ingress Type: Choosing it as Private as it is Database
 * Port: 3306
 * Name: sql-port
-* **Then click on Update button**
+* **Then click on Add button**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/12-svc.png)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/dc5ce3be-532c-458f-8ad8-42b7e0cde8e1" />
 
 * **Then click on Continue button.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/6da84e58-a9c4-43c1-a1cc-36b24efcbe8c)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/23feae54-c7a9-4a20-867e-2a967e889eb8" />
 
 * **Fill the Required Details for Request Quota Section and click on Continue.**
 
@@ -113,19 +115,26 @@
 
 * **Leave other values as default. For more information** [Click here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/setresource)
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/ff1f9545-8c91-4030-934a-2b37d7fcb8ff)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/2d82edf0-b358-4520-89a7-ab2a38312087" />
 
 * **Fill the Required Details for Configuration & Secrets Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/secrets&config)
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/77e6128f-240d-4260-9ecb-6beec6c54c7f)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/424fd337-d39c-47c5-839b-d8a5763b5dba" />
+
+* **Fill the Required Details for Mount Details Section and click on Continue.**
+
+  * **Leave all values as default.
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/b05aa623-e8db-45b3-8cfe-037228ade3df" />
+
 
 * **Fill the Required Details for Env variables Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](http://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/environmentvar)
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/3be9118d-b4ae-48d8-85ac-28f7d4f91930)
+
 
 * **Fill the Required Details for Node And Service Affinity Section and click on Continue.**
 
