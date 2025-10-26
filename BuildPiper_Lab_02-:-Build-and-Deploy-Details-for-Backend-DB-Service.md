@@ -134,13 +134,15 @@
 
   * **Leave all values as default. For more information** [Click Here](http://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/environmentvar)
 
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/7c848c6c-28fa-4cc7-b911-0e4bddf7ad6a" />
 
 
 * **Fill the Required Details for Node And Service Affinity Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/affinity)
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/68516e59-fa1d-4aab-b0c1-d85b6027e4ee)
+![image](https://github.com/user-attachments/assets/0cab5b48-8d73-4db3-8bc0-d44a76da2b67)
+
 
 * **Fill the Required Details for Tolerations And Priorities Section and click on Continue.**
 
