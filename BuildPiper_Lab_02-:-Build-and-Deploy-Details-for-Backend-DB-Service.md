@@ -141,41 +141,41 @@
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/affinity)
 
-![image](https://github.com/user-attachments/assets/0cab5b48-8d73-4db3-8bc0-d44a76da2b67)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0cab5b48-8d73-4db3-8bc0-d44a76da2b67" />
 
 * **Fill the Required Details for Security Context Details Section and click on Continue.**
 
    * **Leave all values as default**
 
-![image](https://github.com/user-attachments/assets/8337388a-f1f2-4c2f-81be-010b0c94b744)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8337388a-f1f2-4c2f-81be-010b0c94b744" />
 
 
 * **Fill the Required Details for Tolerations And Priorities Section and click on Continue.**
 
    * **Leave all values as default**
 
-![image](https://github.com/user-attachments/assets/d02b174d-678c-47a5-9baf-2adcfa7c7552)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d02b174d-678c-47a5-9baf-2adcfa7c7552" />
 
 
 * **Fill the Required Details for Liveness/Readiness Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/setliveness)
 
-![image](https://github.com/user-attachments/assets/83827a3b-1336-41af-995b-2bff0a8fd9fd)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/83827a3b-1336-41af-995b-2bff0a8fd9fd" />
 
 
 * **Fill the Required Details for Lables/Annotations Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/labels)
 
-![image](https://github.com/user-attachments/assets/2db49bbf-bc3c-4d6e-8b10-2bebfe9d0ae1)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2db49bbf-bc3c-4d6e-8b10-2bebfe9d0ae1" />
 
 
 * **Fill the Required Details for Hooks Section and click on Submit.**
 
   * **Leave all values as default. For more information** [Click Here](buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/preposthooks)
 
-![image](https://github.com/user-attachments/assets/a10f27da-dbca-4251-b2d2-5f0133aef004)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a10f27da-dbca-4251-b2d2-5f0133aef004" />
 
 
 * Now our Service Configs are completed to deploy Backend-DB Service
@@ -183,7 +183,8 @@
 * **Let's deploy the image now to our cluster**
   * **Click on deploy icon.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/13-svc.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/e776ddb3-5880-472d-ae00-1261a2686bb9" />
+
 
 * **Now select tag and Click on Trigger Deploy button.**
   * **tag: latest**
