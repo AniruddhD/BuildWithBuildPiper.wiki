@@ -173,15 +173,24 @@ Fill the Required Details for Mount Details Section and click on Continue.
 * **Now select tag and Click on Trigger Deploy button.**
   * **tag: latest**
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/40.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b28c6ef9-dc7a-45bf-a5a6-156d32f852ef" />
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/41.png)
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/308ecf24-99de-4575-94f1-2d9733febfbb" />
+
+
+* **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/713b51ee-e295-454a-8704-56315219b076" />
+
 
 * **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/42.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/1234fcca-f17b-4d17-b24c-b63ad94960e5" />
 
-* **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
+.
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/4aac9edb-6593-4a0b-af2d-8f7edee0a486" />
 
 
 * Finally, access your application with your public endpoint URL <your-team-name-frontend-app.com>
