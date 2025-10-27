@@ -64,11 +64,12 @@
 
 * **Scroll down and Click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/30ff33a6-ffec-4c86-a1fd-b4e16981e950)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/399fe84b-90df-4355-a56e-88ae2dccc46c" />
+
 
 * **As we saw that our Build Job completed successfully, Now we can move to create the Job for Deploy docker image.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/28ec31f8-c7c1-44fb-9ac6-7905de2c87d9)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b3e08cb8-42fa-4c3a-a530-853d19cc8e08" />
 
 
 ## Step 2
