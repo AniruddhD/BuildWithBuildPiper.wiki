@@ -190,24 +190,31 @@
 * **Now select tag and Click on Trigger Deploy button.**
   * **tag: latest**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/14-svc.png)
+<img width="900" height="425" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/d93d7b15-7ea5-4261-bf52-0c68229503ca" />
 
 * **For checking your deployment logs, scroll down and click on Deploy#{Build Number}. A new tab will open.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/35027ba2-0517-4476-8c04-fb9275cf9c52)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8b4277a6-2bd9-4916-a608-54327a6d21ce" />
+
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3b283ad4-9da6-4ee2-b839-812579922e9f" />
+
 
 * **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/15-svc.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0ebb6582-27f2-4c3f-a05c-8d5a2e7690c0" />
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/16-svc.png)
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/17-svc.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/92bbed77-7885-47e2-a58c-46f93a58d64d" />
+
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d85a1203-cd61-49e7-96b8-d373f748fa49" />
 
 
 * **Return to your old tab and see we have successfully deployed our Backend-DB Service.**
 
-![image](https://github.com/OT-TRAINING/BuildWithBuildPiper/assets/129478158/b124de5e-3e7a-41d6-b847-fc4ae3be4261)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/61ebad05-983a-4452-a3b1-39bc18259919" />
+
 
 ***
 
