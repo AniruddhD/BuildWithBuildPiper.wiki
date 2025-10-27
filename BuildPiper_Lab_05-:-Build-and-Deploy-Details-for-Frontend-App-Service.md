@@ -84,7 +84,8 @@
 * **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retrun to your previous tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/33.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/59288a21-dde8-480f-91b6-1496eb4e15d7" />
+
 
 
 * **Fill the Required Details for Access Level Section and click on Continue.**
@@ -94,10 +95,15 @@
 * Deployment Name: your-team-name-frontend-app-dev-dev           # This name will come automatically
 * Desired Replica Count: 1                                       # This name will come automatically
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/34.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/21deb2e2-170c-4eb8-9a43-6559d5e3b93a" />
+
 
 
 * **Scroll down in this page and click on `Add Access level`.**
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7c37446c-733a-451c-8bf0-dedf59d2dc5b" />
+
+
 ```bash
 * Ingress Type: Choosing it as Public as it has to be exposed publically
 * Name : frontend-port
@@ -108,7 +114,6 @@
 * Target Port : 8080
 ```
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/36.png)
 
 
 * **Then click on Update button**
