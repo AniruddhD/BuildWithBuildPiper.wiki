@@ -19,7 +19,7 @@
 
 * Make sure you are able to login into the BuildPiper Console and the Home page will look like below:
 
-<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/4a14612a-b1e6-4456-bfdb-bc845f67dbb0" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/4a14612a-b1e6-4456-bfdb-bc845f67dbb0" />
 
 ## If all above steps completed for you then you are good to start with the Lab:
 
