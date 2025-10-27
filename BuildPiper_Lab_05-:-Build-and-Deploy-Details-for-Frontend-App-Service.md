@@ -60,14 +60,20 @@
 
 <img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/29e4e5e1-06ac-4892-af21-97144b351c3a" />
 
+.
 
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d68ab2e4-0986-4866-97fb-a9fb4118c95b" />
 
 
 * **Scroll down and Click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
 
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/71e496f9-c568-4de9-813f-7671fab0a8ca" />
+
+
 * **As we saw that our Build Job completed successfully.**
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/32.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7f3dc88f-59c8-4ac9-9991-5ff75f7974ce" />
+
 
 * **And successfully, we have configured the Build Config and Build our Frontend-App MS.**
 
