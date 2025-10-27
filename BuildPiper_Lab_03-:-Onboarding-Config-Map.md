@@ -27,15 +27,17 @@ spring.jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect
 
 * Now go to environment overview section and click on the respective environment. You will see a complete dashboard, listing you all the services and other categories as well
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/18-svc.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/36382939-3626-4f18-b170-db0580b1ec3d" />
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/19-svc.png)
+.
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0aad9325-e265-4446-aa6e-17269bc6b197" />
+
 
 * Select `Config Maps` section. You will see the below dashboard. And Click on Add Config Map.
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/20-svc.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/79380000-e923-48dd-84cb-fda647ef88d2" />
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/21-svc.png)
 
 * Now, we need to fill the following details for deploying the ConfigMap :
 
@@ -46,9 +48,11 @@ spring.jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect
 
 And this is how your section gonna look like. Click on `Save` and the ConfigMap will get deploy.
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/22-svc.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/531b3fc7-c60a-467f-b705-6f99fa55aa9f" />
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/23-svc.png)
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2c0aa48f-2b9a-4d7f-9054-07c752ed9ac4" />
+
 
 
 `Would anyone like to tell why we did the above activity, before proceeding with the Frontend-App ??`
