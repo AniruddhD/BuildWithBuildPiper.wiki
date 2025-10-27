@@ -20,43 +20,46 @@
 
 * **Scroll down and Click on `Configure Build` button that is placed on center.**
 
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a186416b-d4f2-4cb7-8c0d-dcf5059a1ce9" />
+
+
 * **Fill the required details for `Source Details` section and click on Continue.**
 
   * **GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git**
   * **Branch: Main**
-
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/28.png)
-
 * **Build Context: .**
 * **Please Enter Docker File Path with respect to build context: Dockerfile**
-* **Image Name: Leave that as default value # This name will come automatically .**
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/27.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b666edce-42bc-436a-a877-ea335d581028" />
 
-
-* **Fill the required details for CI Details section and click on Continue.**
-
-  * **Language: Java       #As this service is for Frontend App and is Java Based**
-  * **CI Scope: NO**
-
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/29.png)
 
  **Fill the required details for Env Variable section and click on Continue.**
 
   * **We are leaving it default for now by setting it to no and click on `Continue` button.**
 
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2e5ec8a7-a17e-49fd-90c2-25bca07661a5" />
+
+
 * **Fill the required details for Hooks section and click on Submit.**
 
   * **We are leaving it default for now by setting it to no**
 
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/47aa5ba6-2e8e-4297-a652-c7e2c5d278ae" />
+
+
 * **Now your job is ready for building the Image.**
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/30.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a5b17749-4d61-4064-8543-4117c45e20d0" />
+
+.
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/01a0b488-9a4d-4b96-8bc0-10bca55fb503" />
 
 
 * **Now Click on `Build` icon.** And, click on `Trigger Build` button to build job for Frontend-App Service.**
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/31.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/29e4e5e1-06ac-4892-af21-97144b351c3a" />
+
 
 
 
