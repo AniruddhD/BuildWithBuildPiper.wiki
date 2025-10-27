@@ -113,15 +113,15 @@
 * Port: 8080
 * Target Port : 8080
 ```
+* **Then click on Add button**
 
-
-
-* **Then click on Update button**
-
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/35.png)
-
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/69d55c9f-8d4e-447a-b883-06754843fb1f" />
 
 * **Then click on Continue button.**
+
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3110fbf2-9560-490b-8987-e4234a552d00" />
+
 
 * **Fill the Required Details for Request Quota Section and click on Continue.**
      * We will be updating values for Memory and CPU Quota.
@@ -130,13 +130,22 @@
      * Limit Memory Quota: 1000
      * Limit CPU Quota: 1000
 
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/90f8cb2d-4feb-4cfb-a3eb-e33a781375cf" />
+
+
 * **Fill the Required Details for Configuration & Secrets Section and click on Continue.**
 
   * **Select Define from ConfigMap**
   * Now, select the config map which you have deployed from the drop down.
   * In Volume Mount path placeholder, append `/etc/app/config/`
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/37.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d1f48ddc-aab2-47be-bd03-bd671238b4b5" />
+
+Fill the Required Details for Mount Details Section and click on Continue.
+
+**Leave all values as default.
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b3785d96-8fa2-4a2a-9761-43a3ea3a1394" />
 
 
 * **Fill the Required Details for Env variables Section and click on Continue.**
@@ -145,7 +154,9 @@
   * In key placeholder, append `SPRING_CONFIG_LOCATION`.
   * In Value placeholder, append `/etc/app/config/`.
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/38.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/5a7f0929-b774-4c0d-8701-ffb27d2a60fa" />
+
+
 
 * **Now keep the all the fields as default values and move to save the deploy details for the MS.**
 
@@ -155,7 +166,8 @@
 * **Let's deploy the service now to our cluster**
   * **Click on deploy icon.**
 
-![](https://github.com/OT-TRAINING/BuildWithBuildPiper/blob/blob/images/39.png)
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/43c19994-9684-4542-867a-641a8dbd5703" />
+
 
 
 * **Now select tag and Click on Trigger Deploy button.**
