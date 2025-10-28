@@ -19,18 +19,17 @@
 
 * **Scroll down and Click on `Configure Build` button that is placed on center.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3997304d-dd68-4172-a4da-85d15838d64c" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d2007130-2b9c-4ad4-92f1-3e918f0e97e4" />
 
 
 * **Fill the required details for `Source Details` section and click on Continue.**
 
   * **GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git**
   * **Branch: Main**
-* **Build Context: .**
-* **Please Enter Docker File Path with respect to build context: DockerFile.mysql**
-* **Image Name: Leave that as default value # This name will come automatically .**
+  * **Build Context: .**
+  * **Please Enter Docker File Path with respect to build context: DockerFile.mysql**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f82dd54e-2a6e-4ad0-9b0d-10f1908643a0" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/dcf046fc-e7e7-40bb-a9f2-1f7a28fab4ed" />
 
 
 * **Fill the required details for Env Variable section and click on Continue.**
@@ -54,7 +53,8 @@
 
 * **Now Click on `Build` icon.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/6cdd92d6-b7f4-4da7-b916-9e078b01f299" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8c127c8e-caec-4a7a-a77e-30cd71400033" />
+
 
 
 * **Now click on `Trigger Build` button to build job for Backend-DB Service.**
