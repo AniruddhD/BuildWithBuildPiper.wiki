@@ -21,7 +21,7 @@
 
 <img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/4a14612a-b1e6-4456-bfdb-bc845f67dbb0" />
 
-# Next Steps
+## Next Steps
 
 * If you have completed all the steps above, you are ready to start the Lab.
 
