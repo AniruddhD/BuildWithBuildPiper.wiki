@@ -88,8 +88,7 @@
 * **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retrun to your previous tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/59288a21-dde8-480f-91b6-1496eb4e15d7" />
-
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/5396b312-06e1-4e43-94c6-2f94803db7d8" />
 
 
 * **Fill the Required Details for Access Level Section and click on Continue.**
@@ -99,13 +98,12 @@
 * Deployment Name: your-team-name-frontend-app-dev-dev           # This name will come automatically
 * Desired Replica Count: 1                                       # This name will come automatically
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/21deb2e2-170c-4eb8-9a43-6559d5e3b93a" />
-
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/18f21482-8385-4cf6-b4a7-235f5f5c2dca" />
 
 
 * **Scroll down in this page and click on `Add Access level`.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7c37446c-733a-451c-8bf0-dedf59d2dc5b" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/cf1ac51a-8344-4986-bf8e-89fbf283bc01" />
 
 
 ```bash
@@ -119,7 +117,8 @@
 ```
 * **Then click on Add button**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/69d55c9f-8d4e-447a-b883-06754843fb1f" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/849e9c90-9976-4612-aa34-29b4ea3c6af6" />
+
 
 * **Then click on Continue button.**
 
