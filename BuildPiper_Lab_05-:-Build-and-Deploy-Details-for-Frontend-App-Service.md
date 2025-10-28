@@ -123,7 +123,8 @@
 * **Then click on Continue button.**
 
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3110fbf2-9560-490b-8987-e4234a552d00" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9e7cb8a7-38c7-4386-a69d-b9a6a2ce8386" />
+
 
 
 * **Fill the Required Details for Request Quota Section and click on Continue.**
@@ -133,7 +134,7 @@
      * Limit Memory Quota: 1000
      * Limit CPU Quota: 1000
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/90f8cb2d-4feb-4cfb-a3eb-e33a781375cf" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/735ca82e-c41c-4951-9984-d9dcc46d8a04" />
 
 
 * **Fill the Required Details for Configuration & Secrets Section and click on Continue.**
@@ -142,13 +143,14 @@
   * Now, select the config map which you have deployed from the drop down.
   * In Volume Mount path placeholder, append `/etc/app/config/`
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d1f48ddc-aab2-47be-bd03-bd671238b4b5" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2d2e29ce-c928-43d6-b8c6-8d08b7506bab" />
+
 
 Fill the Required Details for Mount Details Section and click on Continue.
 
 **Leave all values as default.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b3785d96-8fa2-4a2a-9761-43a3ea3a1394" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0a797e11-3c6b-4133-a6c6-d816c4f55d8e" />
 
 
 * **Fill the Required Details for Env variables Section and click on Continue.**
@@ -157,7 +159,7 @@ Fill the Required Details for Mount Details Section and click on Continue.
   * In key placeholder, append `SPRING_CONFIG_LOCATION`.
   * In Value placeholder, append `/etc/app/config/`.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/5a7f0929-b774-4c0d-8701-ffb27d2a60fa" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/1a40e3ad-fc8b-4e8c-b249-ae36552d85f3" />
 
 
 
@@ -169,7 +171,8 @@ Fill the Required Details for Mount Details Section and click on Continue.
 * **Let's deploy the service now to our cluster**
   * **Click on deploy icon.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/43c19994-9684-4542-867a-641a8dbd5703" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/5d4e4665-6621-47fd-b70b-76d82a2ba756" />
+
 
 
 
