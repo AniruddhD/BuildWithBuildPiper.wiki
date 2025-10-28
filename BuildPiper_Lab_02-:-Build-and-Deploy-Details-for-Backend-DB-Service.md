@@ -204,7 +204,8 @@
 * **Let's deploy the image now to our cluster**
   * **Click on deploy icon.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/e776ddb3-5880-472d-ae00-1261a2686bb9" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f3eab991-4f6f-4434-985b-2630c87f345e" />
+
 
 
 * **Now select tag and Click on Trigger Deploy button.**
@@ -214,26 +215,31 @@
 
 * **For checking your deployment logs, scroll down and click on Deploy#{Build Number}. A new tab will open.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8b4277a6-2bd9-4916-a608-54327a6d21ce" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/92aeb682-1d7c-4c15-9777-218b16d70a1e" />
 
+.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3b283ad4-9da6-4ee2-b839-812579922e9f" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/ad79fd86-9686-49a2-a763-6b19b6781ed1" />
 
 
 * **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0ebb6582-27f2-4c3f-a05c-8d5a2e7690c0" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/63f5008b-3bc1-430a-ade6-c8029ef6b25d" />
 
+.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/43b7b54b-6b2c-4e1c-94b7-beeac4f0abe4" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/4ea2c0d5-4024-49cf-83d3-d67b48c01b82" />
 
+.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d85a1203-cd61-49e7-96b8-d373f748fa49" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8eef2787-22dd-4730-ad68-48b3e98c0b48" />
+
 
 
 * **Return to your old tab and see we have successfully deployed our Backend-DB Service.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/61ebad05-983a-4452-a3b1-39bc18259919" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/402c8100-f1ed-4aa0-abcd-50a4a5a5c46b" />
+
 
 
 ***
