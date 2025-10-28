@@ -13,23 +13,28 @@
 
 * We need to go to the Services Overview Section and click on `Add Service` button.
 
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0d77dd67-fbdb-4ba8-b40b-2b8a9fed4a3f" />
+
+
 *  **Choose the Service Name that you want to have and click on Save & Continue.**
-   * **Name of Your Service should be `<your-team-name>-frontend-app`** eg : team1-frontend-app
+   * **Name of Your Service should be `<your-team-name>-frontend-app`** eg : team-a-frontend-app
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/22cbf1ed-aacc-426d-9241-526f95928c85" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3c802f1a-5844-467c-a403-4d4c3161cf76" />
 
 
-*  **Now Select `Environment` and `User Group Access` that you want to give to the service and click on Save & Continue.**
+
+*  **Now Select `Environment` and `Select Push Registry` that you want to give to the service and click on Save & Continue.**
 
    * **Environment: dev**
    * **Select Push Registry: BP**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/37f94aba-e179-4408-9e90-64b2ff5fda42" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/608b4ccd-a7a2-46be-884a-2a26aa9d5a8f" />
+
 
 
 * **Now you are at Service Home Page where you can choose all the steps you want to perform on this service.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/4f6a0b60-0496-45b9-82d8-62303a803309" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0b297ce3-65a2-476d-ab2a-0ca251567571" />
 
 
 **`Pretty Good Everyone, We have onboarded the Frontend-App Service under the application, now it's time to build and deploy it. Let's move to next part where we gonna configure both build and deploy details of this MicroService.`**
