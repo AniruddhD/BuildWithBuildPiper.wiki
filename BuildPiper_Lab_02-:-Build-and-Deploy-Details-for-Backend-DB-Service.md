@@ -80,12 +80,12 @@
 * **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retuen to your previous tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/676967bb-43d1-4817-b22b-54f8819c0f17" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a508d33d-8ebc-4dea-b31c-6010f2a3cb8c" />
 
 
 * Now click on `BuildPiper-UI` continue button.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a2260c4e-070f-4393-8b84-7fb3af29f960" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/4c89bc0f-7d71-4a6c-8547-4c66480f0635" />
 
 
 * **Fill the Required Details for Access Level Section and click on Continue.**
