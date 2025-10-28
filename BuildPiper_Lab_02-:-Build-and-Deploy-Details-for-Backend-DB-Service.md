@@ -83,12 +83,13 @@
 * **To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So retuen to your previous tab for BuildPiper-UI section.**
   * **Scroll down and click on `DEPLOY DETAILS`**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a508d33d-8ebc-4dea-b31c-6010f2a3cb8c" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f36cc35c-6196-4b5a-ac8d-66ef21c44a08" />
 
 
 * Now click on `BuildPiper-UI` continue button.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/4c89bc0f-7d71-4a6c-8547-4c66480f0635" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b4fa3d5f-755d-48f0-a284-9448f99f753d" />
+
 
 
 * **Fill the Required Details for Access Level Section and click on Continue.**
@@ -98,21 +99,25 @@
 * Deployment Name: your-team-name-backend-db-dev-dev          # This name will come automatically
 * Desired Replica Count: 1                                    # This name will come automatically
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7a9e9900-4f7e-43cd-9c6c-d9bcfa36c712" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/bd7e3142-a7bc-4852-ac22-5bb2a70ce0e0" />
 
 
 * **Scroll down in this page and click on `Add Access level`.**
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/96edbfcb-bad5-4f3e-b0e1-8b6ab1b0658f" />
+
+
 * Ingress Type: Choosing it as Private as it is Database
 * Port: 3306
 * Name: sql-port
 * **Then click on Add button**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/5b568763-33b9-447e-bd65-7c029e06938b" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7910c190-47b3-4255-a0f6-b555dda04c05" />
 
 
 * **Then click on Continue button.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9035e8e4-d608-445f-bc21-f6a77b03b59a" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7c6645ad-c127-4469-af5f-489ba46cc7b6" />
 
 
 * **Fill the Required Details for Request Quota Section and click on Continue.**
@@ -123,71 +128,75 @@
 
 * **Leave other values as default. For more information** [Click here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/setresource)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/052fcff4-4966-48fd-b76b-23078ee75a31" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/dd5e5a6c-e808-4a06-8808-1c1679b99c72" />
 
 
 * **Fill the Required Details for Configuration & Secrets Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/secrets&config)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/bf194619-1341-4b80-adb0-6d078b2dae20" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a152b421-ec82-428f-b9ef-26b6d034c59f" />
+
 
 
 * **Fill the Required Details for Mount Details Section and click on Continue.**
 
   * **Leave all values as default.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/61257972-3e82-4778-a7b4-956e9854a159" />
-
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3e9f43da-9181-454c-abb5-aca2a5327155" />
 
 
 * **Fill the Required Details for Env variables Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](http://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/environmentvar)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f4f8f07d-299b-4739-8987-a63ce8348b9f" />
-
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a4bd5e1d-e544-4b96-ab78-7a5dc3a15e6a" />
 
 
 * **Fill the Required Details for Node And Service Affinity Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/affinity)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0cab5b48-8d73-4db3-8bc0-d44a76da2b67" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/83f2575b-09ab-423f-9766-034602056cbd" />
+
 
 * **Fill the Required Details for Security Context Details Section and click on Continue.**
 
    * **Leave all values as default**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8337388a-f1f2-4c2f-81be-010b0c94b744" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9d815ccb-44ad-4a77-a755-1f0dec5b1da0" />
 
 
 * **Fill the Required Details for Tolerations And Priorities Section and click on Continue.**
 
    * **Leave all values as default**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d02b174d-678c-47a5-9baf-2adcfa7c7552" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0f521dcb-65d1-4973-a901-522beea97414" />
+
 
 
 * **Fill the Required Details for Liveness/Readiness Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/setliveness)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/83827a3b-1336-41af-995b-2bff0a8fd9fd" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/c93558a6-168e-4f92-8ee2-8df2a1aa8afb" />
+
 
 
 * **Fill the Required Details for Lables/Annotations Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/labels)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2db49bbf-bc3c-4d6e-8b10-2bebfe9d0ae1" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/17057bbe-1dfa-4ad6-a2aa-ba352b4f077e" />
+
 
 
 * **Fill the Required Details for Hooks Section and click on Submit.**
 
   * **Leave all values as default. For more information** [Click Here](buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/preposthooks)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a10f27da-dbca-4251-b2d2-5f0133aef004" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/ed94f7cd-91bb-420c-8dba-abb309f1c102" />
+
 
 
 * Now our Service Configs are completed to deploy Backend-DB Service
