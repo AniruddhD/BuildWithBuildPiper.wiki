@@ -19,7 +19,7 @@
 
 * **Scroll down and Click on `Configure Build` button that is placed on center.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d2007130-2b9c-4ad4-92f1-3e918f0e97e4" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b3ed8e3d-51b8-444f-92b5-93800d663b6b" />
 
 
 * **Fill the required details for `Source Details` section and click on Continue.**
@@ -27,33 +27,36 @@
   * **GIT URL: Spring-App : https://github.com/OT-TRAINING/BuildWithBuildPiper.git**
   * **Branch: Main**
   * **Build Context: .**
-  * **Please Enter Docker File Path with respect to build context: DockerFile.mysql**
+  * **Please Enter Docker File Path with respect to build context: Dockerfile.mysql**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/dcf046fc-e7e7-40bb-a9f2-1f7a28fab4ed" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f5e05cee-0300-4b6e-ad35-9cced605c81a" />
+
 
 
 * **Fill the required details for Env Variable section and click on Continue.**
 
   * **We are leaving it default for now by setting it to no and click on `Continue` button.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/aa1e50ea-d9bd-4de3-8ee5-e18d08996e8a" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b46d7a66-c526-41df-9cca-31e6ae733a96" />
+
 
 
 * **Fill the required details for Hooks section and click on Submit.**
 
   * **We are leaving it default for now by setting it to no**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f557a11b-f5e6-47d8-a86b-061deac4dd8a" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2b21cb9e-dc4f-4a31-883c-3e439e85aa93" />
+
 
 
 * **Now your job is ready for building the Image.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0f55db57-2d0f-4fff-b21b-72bd154b3a23" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8da4320d-960e-4878-b78d-aa9ae2f8443b" />
 
 
 * **Now Click on `Build` icon.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8c127c8e-caec-4a7a-a77e-30cd71400033" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9e7f451a-dbc2-429e-b17e-d2a116f0009f" />
 
 
 
@@ -64,13 +67,13 @@
 
 * **Scroll down and Click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d5696d76-27e3-4268-b3a1-c6f3ae41c2be" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9e83195e-907e-4fb9-812b-1701b4be20e8" />
+
 
 
 * **As we saw that our Build Job completed successfully, Now we can move to create the Job for Deploy docker image.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2ee7cb26-1472-48a1-b474-d707b610cb29" />
-
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/5d06674c-13cd-4d9e-ab45-3e16788dfd82" />
 
 
 ## Step 2
