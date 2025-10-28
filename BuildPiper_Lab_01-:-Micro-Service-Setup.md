@@ -30,18 +30,18 @@ So in layman terms we will be having 2 MicroService. And for each MS we have to 
 
    * **Name of Your Service should be `<your-team-name>-backend-db`**. eg: team01-backend-db
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/891e3b7b-f9d9-4a66-bb76-f60554ebaf0d" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d0711f8d-8153-455f-b128-83ccb4be1135" />
 
 *  **Now Select `Environment` that you want to give to the service and click on Save & Continue.**
 
    * **Environment: dev**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9b4213de-076f-4317-837a-1264654a17a4" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/fffc46b0-95af-4f44-b3e7-9b3157d59a8c" />
 
 
 * **Now you are at Service Home Page where you can choose all the steps you want to perform on this service.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/da10ee46-f385-4efb-be58-535333e24dd8" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f735f663-8e68-41ab-869b-c8db981e5aac" />
 
 
 **`Pretty Good Everyone, We have onboarded a Service under the application, now it's time to build and deploy it. Let's move to next part where we gonna configure both build and deploy details of the MicroService.`**
