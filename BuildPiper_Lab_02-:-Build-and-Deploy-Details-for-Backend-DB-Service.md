@@ -95,7 +95,8 @@
 * Deployment Name: your-team-name-backend-db-dev-dev          # This name will come automatically
 * Desired Replica Count: 1                                    # This name will come automatically
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f78d5c99-b544-4c95-89b4-8ba407bc74fb" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7a9e9900-4f7e-43cd-9c6c-d9bcfa36c712" />
+
 
 * **Scroll down in this page and click on `Add Access level`.**
 * Ingress Type: Choosing it as Private as it is Database
@@ -103,11 +104,13 @@
 * Name: sql-port
 * **Then click on Add button**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/dc5ce3be-532c-458f-8ad8-42b7e0cde8e1" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/5b568763-33b9-447e-bd65-7c029e06938b" />
+
 
 * **Then click on Continue button.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/23feae54-c7a9-4a20-867e-2a967e889eb8" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9035e8e4-d608-445f-bc21-f6a77b03b59a" />
+
 
 * **Fill the Required Details for Request Quota Section and click on Continue.**
 
@@ -117,26 +120,30 @@
 
 * **Leave other values as default. For more information** [Click here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/setresource)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2d82edf0-b358-4520-89a7-ab2a38312087" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/052fcff4-4966-48fd-b76b-23078ee75a31" />
+
 
 * **Fill the Required Details for Configuration & Secrets Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](https://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/secrets&config)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/424fd337-d39c-47c5-839b-d8a5763b5dba" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/bf194619-1341-4b80-adb0-6d078b2dae20" />
+
 
 * **Fill the Required Details for Mount Details Section and click on Continue.**
 
   * **Leave all values as default.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b05aa623-e8db-45b3-8cfe-037228ade3df" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/61257972-3e82-4778-a7b4-956e9854a159" />
+
 
 
 * **Fill the Required Details for Env variables Section and click on Continue.**
 
   * **Leave all values as default. For more information** [Click Here](http://www.buildpiper.io/documentation/docs/service-onboarding/BuildPiper%20Auto-Generated%20Manifest/environmentvar)
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7c848c6c-28fa-4cc7-b911-0e4bddf7ad6a" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f4f8f07d-299b-4739-8987-a63ce8348b9f" />
+
 
 
 * **Fill the Required Details for Node And Service Affinity Section and click on Continue.**
