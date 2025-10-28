@@ -22,7 +22,7 @@ So in layman terms we will be having 2 MicroService. And for each MS we have to 
 * **As a first step In our Application Section , We need to go to the Services Section and click on `Add Service` button.**
 
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0fef05d6-5868-474a-9155-51ed7c806a69" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/21d2204f-c952-4cfd-9988-e06f77170ce7" />
 
 
 *  **Choose the Service Name that you want to have and click on Save & Continue.**
