@@ -20,7 +20,8 @@
 
 * **Scroll down and Click on `Configure Build` button that is placed on center.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a186416b-d4f2-4cb7-8c0d-dcf5059a1ce9" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8187b897-60b0-41a7-81f0-00f939742f65" />
+
 
 
 * **Fill the required details for `Source Details` section and click on Continue.**
@@ -30,49 +31,52 @@
 * **Build Context: .**
 * **Please Enter Docker File Path with respect to build context: Dockerfile**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b666edce-42bc-436a-a877-ea335d581028" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/4e23dec2-7b4f-43bc-8c2a-76db8afbcc32" />
 
 
  **Fill the required details for Env Variable section and click on Continue.**
 
   * **We are leaving it default for now by setting it to no and click on `Continue` button.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2e5ec8a7-a17e-49fd-90c2-25bca07661a5" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/5ebc1b8e-1476-469c-a5bf-cf51b9d2862c" />
 
 
 * **Fill the required details for Hooks section and click on Submit.**
 
   * **We are leaving it default for now by setting it to no**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/47aa5ba6-2e8e-4297-a652-c7e2c5d278ae" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9111819b-5adf-4966-a404-01c432ccc89c" />
+
 
 
 * **Now your job is ready for building the Image.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a5b17749-4d61-4064-8543-4117c45e20d0" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d9bb7335-85b3-4b0a-b056-74726bcf6bac" />
 
 .
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/01a0b488-9a4d-4b96-8bc0-10bca55fb503" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/46509d3e-1b06-459e-b595-03c1a519f983" />
+
 
 
 * **Now Click on `Build` icon.** And, click on `Trigger Build` button to build job for Frontend-App Service.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/29e4e5e1-06ac-4892-af21-97144b351c3a" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8418421a-5e57-406a-a218-49807d25dd6d" />
 
 .
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d68ab2e4-0986-4866-97fb-a9fb4118c95b" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/ef427395-2799-49c4-a614-22316a793033" />
 
 
-* **Scroll down and Click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
+* **Scroll down and Click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image Job By clicking on `Build#1`you will lend to a new page.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/71e496f9-c568-4de9-813f-7671fab0a8ca" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/c90581ef-fd43-4694-a983-8a266e2dc4b4" />
 
 
 * **As we saw that our Build Job completed successfully.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7f3dc88f-59c8-4ac9-9991-5ff75f7974ce" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/41ea98de-f7c3-4555-8e83-8d168c04fed8" />
+
 
 
 * **And successfully, we have configured the Build Config and Build our Frontend-App MS.**
