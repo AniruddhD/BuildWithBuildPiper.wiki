@@ -27,16 +27,18 @@ spring.jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect
 
 * Now go to environment overview section and click on the respective environment. You will see a complete dashboard, listing you all the services and other categories as well
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/36382939-3626-4f18-b170-db0580b1ec3d" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/bcd1f0f8-f53a-41ad-8817-a359b14cef8a" />
+
 
 .
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/0aad9325-e265-4446-aa6e-17269bc6b197" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/e8f801c4-8698-4bc6-a15e-56f8c80bfa70" />
 
 
 * Select `Config Maps` section. You will see the below dashboard. And Click on Add Config Map.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/79380000-e923-48dd-84cb-fda647ef88d2" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/1a5d3a82-967e-43ad-9454-d1904601dd9d" />
+
 
 
 * Now, we need to fill the following details for deploying the ConfigMap :
@@ -48,8 +50,9 @@ spring.jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect
 
 And this is how your section gonna look like. Click on `Save` and the ConfigMap will get deploy.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/531b3fc7-c60a-467f-b705-6f99fa55aa9f" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/7b7a3cac-ae8c-4aa9-b65f-7d2081a651ac" />
 
+.
 
 <img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2c0aa48f-2b9a-4d7f-9054-07c752ed9ac4" />
 
