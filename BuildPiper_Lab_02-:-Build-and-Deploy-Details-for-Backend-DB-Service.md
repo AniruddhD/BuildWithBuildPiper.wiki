@@ -59,17 +59,18 @@
 
 * **Now click on `Trigger Build` button to build job for Backend-DB Service.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2abe4529-57f1-4c6f-83e9-c5ffe641d335" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f3dd6159-4a12-4a72-815c-2d1518ef6648" />
 
 
 * **Scroll down and Click on `Build#{BuildNumber}`, if you want to see the status and logs of the Build Image Job.By clicking on `Build#1`you will lend to a new page.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/399fe84b-90df-4355-a56e-88ae2dccc46c" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d5696d76-27e3-4268-b3a1-c6f3ae41c2be" />
 
 
 * **As we saw that our Build Job completed successfully, Now we can move to create the Job for Deploy docker image.**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b3e08cb8-42fa-4c3a-a530-853d19cc8e08" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2ee7cb26-1472-48a1-b474-d707b610cb29" />
+
 
 
 ## Step 2
