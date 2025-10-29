@@ -179,24 +179,28 @@ Fill the Required Details for Mount Details Section and click on Continue.
 * **Now select tag and Click on Trigger Deploy button.**
   * **tag: latest**
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b28c6ef9-dc7a-45bf-a5a6-156d32f852ef" />
-
-
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/308ecf24-99de-4575-94f1-2d9733febfbb" />
-
-
-* **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
-
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/713b51ee-e295-454a-8704-56315219b076" />
-
-
-* **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
-
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/1234fcca-f17b-4d17-b24c-b63ad94960e5" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3c07bd2b-5166-48c2-a563-8bb1dcdfae94" />
 
 .
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/4aac9edb-6593-4a0b-af2d-8f7edee0a486" />
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3810f48b-9cc4-48bf-b0b4-c1169b389594" />
+
+
+
+* **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/ef5bd1c3-42bd-4d75-88c4-de3d2c05ebdd" />
+
+
+
+* **Also, to check how the deployment is progressing you can click on `Monitoring Icon', which will tell the descriptive details regarding the MS getting scheduled and its related events**
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/31527564-d5b6-4d62-99c1-8602a5539799" />
+
+.
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/463931f7-4e77-472f-a71c-1ff69cea0871" />
+
 
 
 * Finally, access your application with your public endpoint URL <your-team-name-frontend-app.com>
